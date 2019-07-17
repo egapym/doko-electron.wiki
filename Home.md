@@ -1,8 +1,8 @@
 ## Task
 * [x] 簡単な画面のモックを作ってみる
 * [x] RESTAPIサーバのモック
-* [x] モック用データ作成
   * [doko-server-mock](https://github.com/t-murata-star/doko-server-mock)
+* [x] モック用データ作成
 * [ ] 各ボタン機能
 * [ ] (不要かもしれないけど)離席状態も表示する
 * [ ] 初回起動時
